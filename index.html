@@ -8,20 +8,18 @@
         body {
             font-family: Arial, sans-serif;
             background-color: black;
-            background-image: url("simbolo hexatombe.png");
-            
-            /* Novas propriedades para controlar o fundo */
-            background-position: center;   /* Centraliza horizontal e verticalmente */
-            background-repeat: no-repeat;  /* Impede que a imagem fique se repetindo */
-            background-size: contain;      /* Mantém a imagem inteira visível. Mude para 'cover' se quiser que ela ocupe a tela toda */
-            background-attachment: fixed;  /* Mantém o fundo fixo ao rolar a página */
+            background-image: url("images/simbolo hexatombe.png");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-attachment: fixed; 
 
             margin: 0;
             padding: 20px;
             display: flex;
             justify-content: center;
             align-items: center;
-            min-height: 100vh;             /* Garante que o body ocupe toda a altura do navegador */
+            min-height: 100vh;
             box-sizing: border-box;
         }
         .form-container {
@@ -73,8 +71,6 @@
     
     <!-- Envio direcionado para o Web3Forms -->
     <form action="https://api.web3forms.com/submit" method="POST" id="formWeb3">
-        
-        <!-- IMPORTANTE: Cole sua Access Key recebida por email aqui -->
         <input type="hidden" name="access_key" value="06aa5a30-2fd0-4a52-a916-3817b6920c1e">
 
         <div class="campo-pergunta">
@@ -83,42 +79,41 @@
         </div>
         
         <div class="campo-pergunta">
-            <img src="desejo.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/desejo.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="desejo">O que você espera que o Hexatombe conceda a você no final?</label>
             <textarea id="desejo" name="Desejo" rows="4" required></textarea>
         </div>
 
         <div class="campo-pergunta">
-            <img src="rancor.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/rancor.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="rancor">Descreva a coisa que você mais odeia em três palavras, seja algo, uma pessoa, um conceito, qualquer coisa...</label>
             <textarea id="rancor" name="Rancor" rows="4" required></textarea>
         </div>
 
         <div class="campo-pergunta">
-            <img src="obsessão.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/obsessão.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="obsessão">Descreva como você se sentiria ao perder a coisa que você mais valoriza hoje, uma pessoa, um objeto, um espaço...</label>
             <textarea id="obsessão" name="Obsessão" rows="4" required></textarea>
         </div>
 
         <div class="campo-pergunta">
-            <img src="culpa.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/culpa.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="culpa">Descreva uma situação em sua vida, que você poderia ter agido para mudá-la, mas não o fez por fraqueza própria...</label>
             <textarea id="culpa" name="Culpa" rows="4" required></textarea>
         </div>
 
         <div class="campo-pergunta">
-            <img src="prazer.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/prazer.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="prazer">Descreva a vida perfeita, uma situação em que você é tratado como um rei...</label>
             <textarea id="prazer" name="Prazer" rows="4" required></textarea>
         </div>
 
         <div class="campo-pergunta">
-            <img src="orgulho.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
+            <img src="images/orgulho.png" style="height: 200px; width: 200px; display: block; margin: 0 auto 10px auto;">
             <label for="orgulho">O que você acredita ser sua maior conquista na vida até o dia de hoje?</label>
             <textarea id="orgulho" name="Orgulho" rows="4" required></textarea>
         </div>
 
-        <!-- Personalização extra (Opcional) -->
         <input type="hidden" name="from_name" value="Meu Site Interativo">
         <input type="hidden" name="subject" value="Nova resposta do formulário!">
 
@@ -127,7 +122,6 @@
 </div>
 
 <script>
-    // JavaScript para interceptar o envio e dar um aviso amigável
     document.getElementById('formWeb3').addEventListener('submit', function() {
         alert('Enviando dados...');
     });
