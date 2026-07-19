@@ -9,19 +9,17 @@
             font-family: Arial, sans-serif;
             background-color: black;
             background-image: url("simbolo hexatombe.png");
-            
-            /* Novas propriedades para controlar o fundo */
-            background-position: center;   /* Centraliza horizontal e verticalmente */
-            background-repeat: no-repeat;  /* Impede que a imagem fique se repetindo */
-            background-size: contain;      /* Mantém a imagem inteira visível. Mude para 'cover' se quiser que ela ocupe a tela toda */
-            background-attachment: fixed;  /* Mantém o fundo fixo ao rolar a página */
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-attachment: fixed;
 
             margin: 0;
             padding: 20px;
             display: flex;
             justify-content: center;
             align-items: center;
-            min-height: 100vh;             /* Garante que o body ocupe toda a altura do navegador */
+            min-height: 100vh;
             box-sizing: border-box;
         }
         .form-container {
@@ -70,11 +68,8 @@
     <h3>Revele-as apenas para mim.</h3>
     <h3>Aquele que Observa todas as suas ações.</h3>
     <h3>Revele suas Verdadeiras Intenções.</h3>
-    
     <!-- Envio direcionado para o Web3Forms -->
     <form action="https://api.web3forms.com/submit" method="POST" id="formWeb3">
-        
-        <!-- IMPORTANTE: Cole sua Access Key recebida por email aqui -->
         <input type="hidden" name="access_key" value="06aa5a30-2fd0-4a52-a916-3817b6920c1e">
 
         <div class="campo-pergunta">
@@ -118,7 +113,6 @@
             <textarea id="orgulho" name="Orgulho" rows="4" required></textarea>
         </div>
 
-        <!-- Personalização extra (Opcional) -->
         <input type="hidden" name="from_name" value="Meu Site Interativo">
         <input type="hidden" name="subject" value="Nova resposta do formulário!">
 
@@ -127,7 +121,6 @@
 </div>
 
 <script>
-    // JavaScript para interceptar o envio e dar um aviso amigável
     document.getElementById('formWeb3').addEventListener('submit', function() {
         alert('Enviando dados...');
     });
